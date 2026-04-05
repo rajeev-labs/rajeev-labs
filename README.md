@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rajeev
 
-<!--
-**rajeev-labs/rajeev-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Focus
+- Systems & Architecture
+- Data Platforms & Analytics
+- AI in real-world workflows
+- Integrations & APIs
 
-Here are some ideas to get you started:
+## Current Work
+- Exploring AI use cases in operations
+- Building API-first integrations
+- Improving data flow and decision systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Building
+- Practical AI tools
+- Scalable backend patterns
